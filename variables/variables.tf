@@ -1,0 +1,25 @@
+variable "ami_id" {
+  type        = string
+  description = "AMI id for devops."
+  default     = "ami-08f44e8eca9095668"
+
+}
+
+variable "instance_type" {
+  default     = "t3.micro"
+
+}
+
+variable "ec2_tag" {
+    type= map(string)
+  default     = {
+    Name= "HelloWorld"
+    purpose = "variables-demo"
+  }
+
+}
+
+variable "sg_name" {
+  default     = "allow_all"
+
+}
